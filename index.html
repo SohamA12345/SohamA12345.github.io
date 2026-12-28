@@ -5,9 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Soham Aich | Engineering Portfolio</title>
-    <meta name="description" content="Engineering portfolio showcasing FPGA, PCB design and embedded systems projects.">
+    <meta name="description" content="Engineering portfolio showcasing FPGA development, PCB design, embedded systems and electronics engineering.">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
 <header>
@@ -16,94 +17,332 @@
         <div class="nav-links">
             <a href="#projects">Projects</a>
             <a href="#about">About</a>
-            <a href="https://github.com/SohamA12345">GitHub</a>
+            <a href="https://github.com/SohamA12345" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
     </nav>
 </header>
 
 <main>
+
+    <!-- HERO SECTION -->
     <section class="hero">
         <p class="eyebrow">ELECTRICAL & ELECTRONIC ENGINEERING</p>
+
         <h1>Hi, I'm <span>Soham Aich.</span></h1>
+
         <p class="intro">
             I design and build electronic systems, exploring
             FPGA development, digital hardware, embedded systems
             and PCB design.
         </p>
+
         <a class="button" href="#projects">Explore my projects ↓</a>
     </section>
 
+
+    <!-- PROJECTS SECTION -->
     <section id="projects">
         <p class="eyebrow">SELECTED WORK</p>
         <h2>Engineering Projects</h2>
 
         <div class="project-grid">
 
+
+            <!-- ESP32-C3 SENSING BOARD -->
             <article class="project">
                 <div class="project-image">PCB DESIGN</div>
+
                 <div class="project-info">
                     <h3>ESP32-C3 Sensing Board</h3>
-                    <p>Custom PCB featuring ESP32-C3, environmental sensors
-                    and wireless communication.</p>
-                    <p class="tags">Altium · C++ · Embedded Systems</p>
-                    <a href="#" target="_blank">View interactive design ↗</a>
+
+                    <p>
+                        Custom ESP32-C3 development board featuring
+                        environmental sensing, wireless communication
+                        and a custom-designed PCB.
+                    </p>
+
+                    <p class="tags">
+                        Altium · ESP32-C3 · PCB Design · Embedded C++
+                    </p>
+
+                    <a href="https://365.altium.com/files/CE974B1C-68FD-4351-A6DA-266195524C46"
+                       target="_blank" rel="noopener noreferrer">
+                        Latest Version ↗
+                    </a>
+
+                    <p class="tags">Previous Revisions</p>
+
+                    <a href="https://365.altium.com/files/0398A1E6-F068-4514-92C1-5E0CF01EEDCC"
+                       target="_blank" rel="noopener noreferrer">
+                        Rev01 ↗
+                    </a>
+
+                    <a href="https://365.altium.com/files/D8424FFB-76A7-47FD-BA55-A239B88AA4D8"
+                       target="_blank" rel="noopener noreferrer">
+                        Previous Revision ↗
+                    </a>
                 </div>
             </article>
 
+
+            <!-- CUSTOM ESP32-C3 IOT PLATFORM -->
+            <article class="project">
+                <div class="project-image">EMBEDDED SYSTEMS</div>
+
+                <div class="project-info">
+                    <h3>Custom ESP32-C3 IoT Sensor Platform</h3>
+
+                    <p>
+                        Designed and developed a custom ESP32-C3-based
+                        embedded sensor platform from the ground up.
+                        Integrates an inverted-F PCB antenna for 2.4 GHz
+                        wireless communication, environmental sensing
+                        and a 6-axis IMU.
+                    </p>
+
+                    <p class="tags">
+                        Altium · ESP32-C3 · C++ · RF · Embedded Systems
+                    </p>
+
+                    <p><strong>Key Features:</strong></p>
+
+                    <ul>
+                        <li>Custom ESP32-C3 PCB design</li>
+                        <li>Integrated 2.4 GHz inverted-F antenna</li>
+                        <li>SHT30 temperature and humidity sensing</li>
+                        <li>LSM6DSVTR accelerometer and gyroscope</li>
+                        <li>I²C peripheral communication</li>
+                        <li>Custom power regulation and decoupling</li>
+                        <li>USB/UART programming interface</li>
+                        <li>Low-level embedded firmware</li>
+                        <li>Wi-Fi and Bluetooth LE capability</li>
+                    </ul>
+
+                    <a href="https://365.altium.com/files/C55948D6-E9F8-41FB-A52D-C5E862095871"
+                       target="_blank" rel="noopener noreferrer">
+                        View Interactive PCB Design ↗
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- USB-C PD MOTOR DRIVER -->
+            <article class="project">
+                <div class="project-image">POWER ELECTRONICS</div>
+
+                <div class="project-info">
+                    <h3>Compact 9V USB-C PD Dual DC Motor Driver</h3>
+
+                    <p>
+                        Designed and developed a compact dual-channel
+                        DC motor driver PCB powered through USB-C Power
+                        Delivery. Integrates a CH224D PD sink controller
+                        and TB6612FNG dual H-bridge for independent
+                        bidirectional motor control.
+                    </p>
+
+                    <p class="tags">
+                        Altium · USB-C PD · Power Electronics · PCB Design
+                    </p>
+
+                    <p><strong>Key Features:</strong></p>
+
+                    <ul>
+                        <li>Custom compact PCB with four mounting holes</li>
+                        <li>USB-C PD 9V negotiation using CH224D</li>
+                        <li>TB6612FNG dual H-bridge motor driver</li>
+                        <li>Independent PWM speed and direction control</li>
+                        <li>3.3V microcontroller and FPGA logic interface</li>
+                        <li>SS34 Schottky diode isolation</li>
+                        <li>Bulk capacitance and multi-stage decoupling</li>
+                        <li>Motor-terminal EMI suppression</li>
+                    </ul>
+
+                    <a href="https://365.altium.com/files/FDD24D70-B898-4FAF-A4C0-FDA66AACF6A4"
+                       target="_blank" rel="noopener noreferrer">
+                        View Interactive PCB Design ↗
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- CAN PIC MOTOR CONTROLLER -->
+            <article class="project">
+                <div class="project-image">EMBEDDED HARDWARE</div>
+
+                <div class="project-info">
+                    <h3>Motor Controller with CAN & PIC MCU</h3>
+
+                    <p>
+                        Adelaide Rover Team project involving the design
+                        and development of a PIC microcontroller-based
+                        motor controller with CAN bus communication
+                        for reliable real-time control.
+                    </p>
+
+                    <p class="tags">
+                        PIC MCU · CAN Bus · Embedded C · Altium · PCB Design
+                    </p>
+
+                    <ul>
+                        <li>Developed motor control firmware</li>
+                        <li>Implemented CAN message transmission and reception</li>
+                        <li>Integrated motor driver and power regulation</li>
+                        <li>Designed protection and communication circuitry</li>
+                        <li>Tested motor operation and communication reliability</li>
+                    </ul>
+
+                    <a href="https://365.altium.com/files/C1EA3CA8-1A70-4518-A1E1-0E65F5B69F71"
+                       target="_blank" rel="noopener noreferrer">
+                        View Interactive PCB Design ↗
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 12V BUCK CONVERTER -->
+            <article class="project">
+                <div class="project-image">POWER ELECTRONICS</div>
+
+                <div class="project-info">
+                    <h3>12V High-Current DC-DC Buck Converter</h3>
+
+                    <p>
+                        Designed an efficient high-current synchronous
+                        buck converter using the TPS56A37RPAR.
+                        Converts a higher DC input voltage into a
+                        regulated 12V output capable of supplying
+                        up to 10A.
+                    </p>
+
+                    <p class="tags">
+                        Altium · TPS56A37 · Power Electronics · PCB Design
+                    </p>
+
+                    <ul>
+                        <li>12V regulated output up to 10A</li>
+                        <li>Synchronous buck converter topology</li>
+                        <li>Feedback voltage regulation</li>
+                        <li>Power filtering and decoupling</li>
+                        <li>Thermal and PCB layout considerations</li>
+                        <li>High-current power delivery optimisation</li>
+                    </ul>
+
+                    <a href="https://365.altium.com/files/C1EA3CA8-1A70-4518-A1E1-0E65F5B69F71"
+                       target="_blank" rel="noopener noreferrer">
+                        View Interactive PCB Design ↗
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- BASYS 3 FPGA -->
             <article class="project">
                 <div class="project-image">FPGA DESIGN</div>
+
                 <div class="project-info">
                     <h3>Basys 3 FPGA Projects</h3>
-                    <p>Digital logic development using Verilog,
-                    SystemVerilog and AMD Vivado.</p>
-                    <p class="tags">SystemVerilog · Vivado · FPGA</p>
-                    <a href="#" target="_blank">View on GitHub ↗</a>
+
+                    <p>
+                        Digital logic development using Verilog,
+                        SystemVerilog and AMD Vivado, including
+                        combinational circuits, sequential logic,
+                        counters and testbench-driven verification.
+                    </p>
+
+                    <p class="tags">
+                        SystemVerilog · Verilog · Vivado · FPGA
+                    </p>
+
+                    <a href="#" target="_blank" rel="noopener noreferrer">
+                        View on GitHub ↗
+                    </a>
                 </div>
             </article>
 
+
+            <!-- AUDIO TONE CONTROL -->
             <article class="project">
                 <div class="project-image">PCB DESIGN</div>
+
                 <div class="project-info">
                     <h3>Audio Tone Control PCB</h3>
-                    <p>Analog audio circuit design and custom PCB layout.</p>
-                    <p class="tags">Altium · Analog Electronics · PCB</p>
-                    <a href="#" target="_blank">View interactive design ↗</a>
+
+                    <p>
+                        Designed an analogue audio tone control circuit
+                        and custom PCB layout, exploring analogue
+                        electronics, circuit design and PCB development.
+                    </p>
+
+                    <p class="tags">
+                        Altium · Analogue Electronics · PCB Design
+                    </p>
+
+                    <a href="#" target="_blank" rel="noopener noreferrer">
+                        View Interactive Design ↗
+                    </a>
                 </div>
             </article>
 
+
+            <!-- ZYNQ-7020 -->
             <article class="project">
-                <div class="project-image">HARDWARE</div>
+                <div class="project-image">FPGA HARDWARE</div>
+
                 <div class="project-info">
-                    <h3>Custom Zynq-7020 Board</h3>
-                    <p>Custom FPGA development board and hardware
-                    bring-up experiments.</p>
-                    <p class="tags">Zynq · PCB · FPGA</p>
-                    <a href="#" target="_blank">View on GitHub ↗</a>
+                    <h3>Custom Zynq-7020 Development Board</h3>
+
+                    <p>
+                        Designed and developed a custom Zynq-7020
+                        development board, followed by hardware
+                        bring-up, FPGA programming and peripheral
+                        interfacing experiments.
+                    </p>
+
+                    <p class="tags">
+                        Zynq-7020 · FPGA · Altium · Vivado · Hardware Debugging
+                    </p>
+
+                    <a href="#" target="_blank" rel="noopener noreferrer">
+                        View on GitHub ↗
+                    </a>
                 </div>
             </article>
 
         </div>
     </section>
 
+
+    <!-- ABOUT SECTION -->
     <section id="about">
         <p class="eyebrow">ABOUT ME</p>
+
         <h2>Building at the intersection of hardware and software.</h2>
+
         <p>
             I'm studying Electrical & Electronic Engineering and
             Mathematical & Computer Sciences at Adelaide University.
             My interests include digital design, FPGA development,
-            embedded systems and electronics engineering.
+            embedded systems, electronics engineering and hardware
+            development.
         </p>
+
         <p class="skills">
             SystemVerilog · Verilog · C++ · Python · Altium Designer
-            · AMD Vivado · Embedded Systems · PCB Design
+            · AMD Vivado · Embedded Systems · PCB Design · Digital Logic
         </p>
     </section>
+
 </main>
 
+
+<!-- FOOTER -->
 <footer>
     <p>© 2026 Soham Aich</p>
-    <a href="https://github.com/SohamA12345">GitHub ↗</a>
+    <a href="https://github.com/SohamA12345"
+       target="_blank" rel="noopener noreferrer">
+        GitHub ↗
+    </a>
 </footer>
 
 </body>
