@@ -734,3 +734,222 @@ section {
         transition-duration: 0.01ms !important;
     }
 }
+/* CONTACT SECTION + NAVIGATION CONTACT BUTTON */
+
+/* Keep the navigation contact action visually distinct. */
+.nav-links .nav-contact {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 14px;
+    border: 1px solid var(--green);
+    border-radius: 6px;
+    background: rgba(22, 132, 91, 0.12);
+    color: var(--green-bright);
+    font-weight: 700;
+    transition: all 0.25s ease;
+}
+
+.nav-links .nav-contact:hover {
+    transform: translateY(-2px);
+    border-color: var(--green-bright);
+    background: var(--green);
+    color: #fff;
+    box-shadow: 0 0 16px rgba(54, 168, 120, 0.2);
+}
+
+/* Contact panel */
+.contact-section {
+    margin-top: 20px;
+    margin-bottom: 90px;
+}
+
+.contact-panel {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(28px, 5vw, 52px);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background:
+        radial-gradient(circle at 90% 10%, rgba(54, 168, 120, 0.12), transparent 34%),
+        linear-gradient(135deg, #111914 0%, #0e1511 100%);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+}
+
+.contact-panel::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 150px;
+    height: 150px;
+    border-top: 1px solid rgba(54, 168, 120, 0.22);
+    border-right: 1px solid rgba(54, 168, 120, 0.22);
+    border-top-right-radius: 12px;
+    pointer-events: none;
+}
+
+.contact-panel .section-label {
+    margin-bottom: 14px;
+}
+
+.contact-panel h2 {
+    max-width: 680px;
+    margin-bottom: 14px;
+    color: var(--text);
+    font-size: clamp(27px, 4vw, 38px);
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.contact-description {
+    max-width: 650px;
+    margin-bottom: 25px;
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.contact-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 44px;
+    padding: 10px 18px;
+    border: 1px solid var(--green);
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: all 0.25s ease;
+}
+
+.contact-button-primary {
+    background: var(--green);
+    color: #fff;
+}
+
+.contact-button-primary:hover {
+    transform: translateY(-2px);
+    border-color: var(--green-bright);
+    background: var(--green-bright);
+    color: #fff;
+    box-shadow: 0 5px 20px rgba(22, 132, 91, 0.25);
+}
+
+.contact-button-secondary {
+    background: transparent;
+    color: var(--green-bright);
+}
+
+.contact-button-secondary:hover {
+    transform: translateY(-2px);
+    background: rgba(22, 132, 91, 0.12);
+    border-color: var(--green-bright);
+    color: var(--gold);
+}
+
+.contact-email {
+    margin-top: 20px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.contact-email a {
+    color: var(--muted);
+}
+
+.contact-email a:hover {
+    color: var(--gold);
+}
+
+/* Footer layout with all contact links */
+.footer {
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-links a {
+    color: var(--green-bright);
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+.footer-copyright {
+    color: var(--muted);
+}
+
+/* Keyboard accessibility */
+.nav-contact:focus-visible,
+.contact-button:focus-visible,
+.footer-links a:focus-visible,
+.contact-email a:focus-visible {
+    outline: 2px solid var(--green-bright);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+/* Responsive contact and navigation */
+@media (max-width: 650px) {
+    .navbar {
+        gap: 16px;
+    }
+
+    .nav-links {
+        justify-content: flex-end;
+        flex-wrap: wrap;
+        row-gap: 10px;
+    }
+
+    .nav-links .nav-contact {
+        padding: 6px 10px;
+    }
+
+    .contact-section {
+        margin-bottom: 65px;
+    }
+
+    .contact-panel {
+        padding: 26px 22px;
+    }
+
+    .footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .footer-links {
+        gap: 16px;
+    }
+}
+
+@media (max-width: 420px) {
+    .navbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: flex-start;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+}
