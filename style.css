@@ -1074,3 +1074,20 @@ section {
     background: rgba(212, 175, 55, 0.17);
     box-shadow: 0 0 14px rgba(212, 175, 55, 0.2);
 }
+
+.hero-video {
+    width: 100%;
+    max-width: 420px;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(54, 168, 120, 0.12);
+}
+
+.hero-video video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
