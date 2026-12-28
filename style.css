@@ -1,4 +1,25 @@
 
+/* =========================================
+   SOHAM AICH - ENGINEERING PORTFOLIO
+   Theme: Dark PCB / Green / Gold
+   ========================================= */
+
+/* 1. COLOUR PALETTE */
+
+:root {
+    --background: #0B0D0C;
+    --surface: #111914;
+    --surface-hover: #17231B;
+    --green: #16845B;
+    --green-bright: #36A878;
+    --gold: #D6A84B;
+    --text: #D9E2DC;
+    --muted: #9BAAA0;
+    --border: #293B30;
+}
+
+/* 2. GLOBAL STYLES */
+
 * {
     margin: 0;
     padding: 0;
@@ -10,14 +31,92 @@ html {
 }
 
 body {
-    background: #0b0d12;
-    color: #e8eaf0;
+    position: relative;
+    overflow-x: hidden;
+    background: var(--background);
+    color: var(--text);
     font-family: Arial, sans-serif;
     line-height: 1.7;
 }
 
+a {
+    color: var(--muted);
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+a:hover {
+    color: var(--gold);
+}
+
+/* 3. PCB CIRCUIT DECORATIONS */
+
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    top: 100px;
+    bottom: 40px;
+    width: 100px;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.28;
+
+    background-image:
+        radial-gradient(circle, var(--gold) 2px, transparent 3px),
+        linear-gradient(
+            90deg,
+            transparent 48%,
+            var(--green) 49%,
+            var(--green) 51%,
+            transparent 52%
+        ),
+        linear-gradient(
+            0deg,
+            transparent 48%,
+            var(--gold) 49%,
+            var(--gold) 51%,
+            transparent 52%
+        );
+
+    background-size:
+        45px 65px,
+        45px 65px,
+        45px 65px;
+}
+
+body::before {
+    left: 0;
+}
+
+body::after {
+    right: 0;
+    transform: scaleX(-1);
+}
+
+/* Keep website content above decorations */
+
+header,
+main,
+footer {
+    position: relative;
+    z-index: 1;
+}
+
+@media (max-width: 1100px) {
+    body::before,
+    body::after {
+        display: none;
+    }
+}
+
+/* 4. NAVIGATION */
+
 header {
-    border-bottom: 1px solid #252833;
+    border-bottom: 1px solid var(--border);
+    background: rgba(11, 13, 12, 0.92);
+    position: relative;
+    z-index: 10;
 }
 
 nav {
@@ -32,7 +131,12 @@ nav {
 .logo {
     font-size: 24px;
     font-weight: bold;
-    color: #fff;
+    color: var(--gold);
+    letter-spacing: -1px;
+}
+
+.logo:hover {
+    color: var(--green-bright);
 }
 
 .nav-links {
@@ -40,14 +144,11 @@ nav {
     gap: 25px;
 }
 
-a {
-    color: #a5adbd;
-    text-decoration: none;
+.nav-links a {
+    font-size: 14px;
 }
 
-a:hover {
-    color: #70a5ff;
-}
+/* 5. MAIN CONTENT */
 
 main {
     max-width: 1050px;
@@ -55,13 +156,19 @@ main {
     padding: 0 20px;
 }
 
+section {
+    margin-bottom: 100px;
+}
+
+/* 6. HERO SECTION */
+
 .hero {
     padding: 110px 0 120px;
     max-width: 720px;
 }
 
 .eyebrow {
-    color: #70a5ff;
+    color: var(--green-bright);
     font-size: 12px;
     letter-spacing: 2px;
     font-weight: bold;
@@ -72,40 +179,46 @@ h1 {
     font-size: clamp(38px, 7vw, 64px);
     line-height: 1.2;
     margin-bottom: 25px;
+    letter-spacing: -2px;
 }
 
 h1 span {
-    color: #70a5ff;
+    color: var(--green-bright);
 }
 
 .intro {
-    color: #a5adbd;
+    color: var(--muted);
     font-size: 18px;
     margin-bottom: 30px;
+    max-width: 650px;
 }
 
 .button {
     display: inline-block;
     padding: 11px 20px;
-    background: #70a5ff;
-    color: #0b0d12;
+    background: var(--green);
+    color: #FFFFFF;
     border-radius: 6px;
     font-weight: bold;
+    transition: all 0.25s ease;
 }
 
 .button:hover {
-    background: #a0c2ff;
-    color: #0b0d12;
+    background: var(--green-bright);
+    color: #FFFFFF;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(22, 132, 91, 0.25);
 }
 
-section {
-    margin-bottom: 100px;
-}
+/* 7. SECTION HEADINGS */
 
 h2 {
     font-size: 30px;
     margin-bottom: 30px;
+    letter-spacing: -0.5px;
 }
+
+/* 8. PROJECT GRID */
 
 .project-grid {
     display: grid;
@@ -113,22 +226,52 @@ h2 {
     gap: 22px;
 }
 
+/* 9. PROJECT CARDS */
+
 .project {
-    background: #131720;
-    border: 1px solid #252b38;
+    background: var(--surface);
+    border: 1px solid var(--border);
     border-radius: 10px;
     overflow: hidden;
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease,
+        background 0.3s ease;
 }
+
+/* Green border and subtle glow on hover */
+
+.project:hover {
+    border-color: var(--green-bright);
+    background: var(--surface-hover);
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 0 8px rgba(54, 168, 120, 0.12),
+        0 0 24px rgba(54, 168, 120, 0.08);
+}
+
+/* 10. PROJECT IMAGE AREA */
 
 .project-image {
     height: 155px;
-    background: #1b2638;
+    background: #17251C;
     display: grid;
     place-items: center;
-    color: #70a5ff;
+    color: var(--gold);
     font-size: 14px;
     letter-spacing: 2px;
+    border-bottom: 1px solid var(--border);
+    transition: border-color 0.3s ease;
 }
+
+.project:hover .project-image {
+    border-bottom-color: var(--green);
+}
+
+/* 11. PROJECT INFORMATION */
 
 .project-info {
     padding: 23px;
@@ -136,49 +279,61 @@ h2 {
 
 .project-info h3 {
     margin-bottom: 10px;
+    color: var(--text);
 }
 
 .project-info p {
-    color: #a5adbd;
+    color: var(--muted);
     font-size: 14px;
 }
 
 .project-info .tags {
     margin: 18px 0;
-    color: #70a5ff;
+    color: var(--green-bright);
     font-size: 12px;
 }
 
 .project-info a {
-    color: #70a5ff;
+    color: var(--gold);
     font-size: 14px;
 }
+
+.project-info a:hover {
+    color: var(--green-bright);
+}
+
+/* 12. ABOUT SECTION */
 
 #about {
     max-width: 750px;
 }
 
 #about p {
-    color: #a5adbd;
+    color: var(--muted);
     margin-bottom: 20px;
 }
 
 #about .skills {
-    color: #70a5ff;
+    color: var(--green-bright);
 }
 
+/* 13. FOOTER */
+
 footer {
-    border-top: 1px solid #252833;
+    border-top: 1px solid var(--border);
     padding: 25px 20px;
     display: flex;
     justify-content: space-between;
     max-width: 1050px;
     margin: auto;
-    color: #a5adbd;
+    color: var(--muted);
     font-size: 13px;
 }
 
+/* 14. RESPONSIVE DESIGN */
+
 @media (max-width: 650px) {
+
     .project-grid {
         grid-template-columns: 1fr;
     }
@@ -190,5 +345,25 @@ footer {
     .nav-links {
         gap: 12px;
         font-size: 13px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .intro {
+        font-size: 16px;
+    }
+}
+
+/* 15. REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
     }
 }
