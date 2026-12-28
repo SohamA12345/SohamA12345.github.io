@@ -1,0 +1,194 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0d12;
+    color: #e8eaf0;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    border-bottom: 1px solid #252833;
+}
+
+nav {
+    max-width: 1050px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+a {
+    color: #a5adbd;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #70a5ff;
+}
+
+main {
+    max-width: 1050px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.hero {
+    padding: 110px 0 120px;
+    max-width: 720px;
+}
+
+.eyebrow {
+    color: #70a5ff;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+h1 {
+    font-size: clamp(38px, 7vw, 64px);
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+h1 span {
+    color: #70a5ff;
+}
+
+.intro {
+    color: #a5adbd;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    padding: 11px 20px;
+    background: #70a5ff;
+    color: #0b0d12;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #a0c2ff;
+    color: #0b0d12;
+}
+
+section {
+    margin-bottom: 100px;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.project {
+    background: #131720;
+    border: 1px solid #252b38;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.project-image {
+    height: 155px;
+    background: #1b2638;
+    display: grid;
+    place-items: center;
+    color: #70a5ff;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.project-info {
+    padding: 23px;
+}
+
+.project-info h3 {
+    margin-bottom: 10px;
+}
+
+.project-info p {
+    color: #a5adbd;
+    font-size: 14px;
+}
+
+.project-info .tags {
+    margin: 18px 0;
+    color: #70a5ff;
+    font-size: 12px;
+}
+
+.project-info a {
+    color: #70a5ff;
+    font-size: 14px;
+}
+
+#about {
+    max-width: 750px;
+}
+
+#about p {
+    color: #a5adbd;
+    margin-bottom: 20px;
+}
+
+#about .skills {
+    color: #70a5ff;
+}
+
+footer {
+    border-top: 1px solid #252833;
+    padding: 25px 20px;
+    display: flex;
+    justify-content: space-between;
+    max-width: 1050px;
+    margin: auto;
+    color: #a5adbd;
+    font-size: 13px;
+}
+
+@media (max-width: 650px) {
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 75px 0;
+    }
+
+    .nav-links {
+        gap: 12px;
+        font-size: 13px;
+    }
+}
