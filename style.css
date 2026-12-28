@@ -367,3 +367,21 @@ footer {
         animation-duration: 0.01ms !important;
     }
 }
+
+.project-info ul {
+    padding-left: 20px;
+    margin: 12px 0 18px;
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 0.9rem;
+}
+
+.project-info li {
+    margin-bottom: 3px;
+}
+
+.project-info a {
+    display: inline-block;
+    margin-top: 8px;
+    margin-right: 12px;
+}
