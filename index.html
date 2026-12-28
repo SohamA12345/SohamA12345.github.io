@@ -4,383 +4,587 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Soham Aich - Electrical and Electronic Engineering portfolio featuring FPGA, PCB design, embedded systems and hardware projects.">
     <title>Soham Aich | Engineering Portfolio</title>
-    <meta name="description" content="Engineering portfolio showcasing FPGA development, PCB design and embedded systems.">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<header>
-    <nav>
-        <a class="logo" href="#">S.A.</a>
-        <div class="nav-links">
-            <a href="#projects">Projects</a>
-            <a href="#about">About</a>
-            <a href="https://github.com/SohamA12345">GitHub</a>
-        </div>
-    </nav>
-</header>
+    <!-- ================= HEADER ================= -->
 
-<main>
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="logo">Soham.</a>
 
-    <!-- HERO -->
-    <section class="hero">
-        <p class="eyebrow">ELECTRICAL & ELECTRONIC ENGINEERING</p>
-        <h1>Hi, I'm <span>Soham Aich.</span></h1>
-
-        <p class="intro">
-            I design and build electronic systems, exploring
-            FPGA development, digital hardware, embedded systems
-            and PCB design.
-        </p>
-
-        <a class="button" href="#projects">Explore my projects ↓</a>
-    </section>
+            <ul class="nav-links">
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#about">About</a></li>
+                <li>
+                    <a href="https://github.com/SohamA12345"
+                       target="_blank"
+                       rel="noopener noreferrer">GitHub</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
 
 
-    <!-- PROJECTS -->
-    <section id="projects">
-        <p class="eyebrow">SELECTED WORK</p>
-        <h2>Engineering Projects</h2>
+    <!-- ================= HERO ================= -->
 
-        <div class="project-grid">
+    <main>
 
+        <section class="hero">
+            <div class="hero-content">
+                <p class="hero-label">ELECTRICAL & ELECTRONIC ENGINEERING</p>
 
-            <!-- ZYNQ-7020 BOARD -->
-            <article class="project">
-                <div class="project-image">FPGA HARDWARE DESIGN</div>
+                <h1>
+                    Building at the intersection of
+                    <span>hardware and software.</span>
+                </h1>
 
-                <div class="project-info">
-                    <h3>Custom Zynq-7020 Development Board</h3>
+                <p class="hero-description">
+                    I'm an Electrical and Electronic Engineering student
+                    interested in FPGA development, PCB design, embedded
+                    systems and digital hardware.
+                    This portfolio showcases some of my engineering
+                    projects and technical work.
+                </p>
 
-                    <p>
-                        Designed and developed a custom Zynq-7020
-                        development board from the ground up.
-                        The board integrates the XC7Z020 FPGA,
-                        DDR3L memory, USB-JTAG/UART programming,
-                        Ethernet, HDMI and peripheral interfaces.
-                        Performed hardware bring-up and FPGA
-                        programming experiments.
-                    </p>
-
-                    <p class="tags">
-                        Zynq-7020 · Altium · FPGA · DDR3L · Hardware Bring-up
-                    </p>
-
-                    <p><strong>Altium 365 Design Revisions:</strong></p>
-
-                    <details class="viewer">
-                        <summary>View Latest Version</summary>
-                        <iframe
-                            src="https://365.altium.com/files/CE974B1C-68FD-4351-A6DA-266195524C46"
-                            title="Zynq-7020 Latest PCB Design"
-                            loading="lazy"
-                            allowfullscreen>
-                        </iframe>
-                    </details>
-
-                    <details class="viewer">
-                        <summary>View Rev01</summary>
-                        <iframe
-                            src="https://365.altium.com/files/0398A1E6-F068-4514-92C1-5E0CF01EEDCC"
-                            title="Zynq-7020 Rev01 PCB Design"
-                            loading="lazy"
-                            allowfullscreen>
-                        </iframe>
-                    </details>
-
-                    <details class="viewer">
-                        <summary>View Previous Revision</summary>
-                        <iframe
-                            src="https://365.altium.com/files/D8424FFB-76A7-47FD-BA55-A239B88AA4D8"
-                            title="Zynq-7020 Previous PCB Design"
-                            loading="lazy"
-                            allowfullscreen>
-                        </iframe>
-                    </details>
-                </div>
-            </article>
-
-
-            <!-- ZYNQ VIVADO DEVELOPMENT -->
-            <article class="project">
-                <div class="project-image">VIVADO · SYSTEMVERILOG</div>
-
-                <div class="project-info">
-                    <h3>Zynq-7020 FPGA Development</h3>
-
-                    <p>
-                        FPGA development using AMD Vivado and the
-                        Zynq-7020 programmable logic fabric.
-                        Developing and testing digital hardware
-                        designs, including RTL modules, simulation
-                        testbenches and FPGA programming.
-                    </p>
-
-                    <p class="tags">
-                        SystemVerilog · Verilog · AMD Vivado · Zynq-7020
-                    </p>
-
-                    <ul>
-                        <li>RTL design and digital logic implementation</li>
-                        <li>Combinational and sequential logic</li>
-                        <li>Simulation and testbench verification</li>
-                        <li>FPGA synthesis and implementation</li>
-                        <li>Hardware programming and bring-up</li>
-                    </ul>
+                <div class="hero-buttons">
+                    <a href="#projects" class="primary-button">
+                        Explore Projects
+                    </a>
 
                     <a href="https://github.com/SohamA12345"
-                       target="_blank" rel="noopener noreferrer">
-                        View FPGA Code on GitHub ↗
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="secondary-button">
+                        GitHub Profile ↗
                     </a>
                 </div>
-            </article>
+            </div>
+        </section>
 
 
-            <!-- BASYS 3 FPGA -->
-            <article class="project">
-                <div class="project-image">FPGA DESIGN</div>
+        <!-- ================= PROJECTS ================= -->
 
-                <div class="project-info">
-                    <h3>Basys 3 FPGA Projects</h3>
+        <section class="projects-section" id="projects">
 
-                    <p>
-                        Digital logic development using Verilog,
-                        SystemVerilog and AMD Vivado. Projects include
-                        combinational circuits, sequential logic,
-                        counters, arithmetic circuits and
-                        simulation-based verification.
-                    </p>
-
-                    <p class="tags">
-                        SystemVerilog · Verilog · Vivado · FPGA
-                    </p>
-
-                    <ul>
-                        <li>Half adders and arithmetic circuits</li>
-                        <li>Flip-flops and sequential logic</li>
-                        <li>8-bit adder design</li>
-                        <li>Clocked counters and control logic</li>
-                        <li>Self-checking simulation testbenches</li>
-                    </ul>
-
-                    <a href="https://github.com/SohamA12345"
-                       target="_blank" rel="noopener noreferrer">
-                        View FPGA Code on GitHub ↗
-                    </a>
-                </div>
-            </article>
+            <div class="section-heading">
+                <p class="section-label">SELECTED WORK</p>
+                <h2>Engineering Projects</h2>
+                <p>
+                    A collection of hardware, electronics and digital
+                    design projects.
+                </p>
+            </div>
 
 
-            <!-- ESP32-C3 IOT PLATFORM -->
-            <article class="project">
-                <div class="project-image">EMBEDDED SYSTEMS</div>
-
-                <div class="project-info">
-                    <h3>Custom ESP32-C3 IoT Sensor Platform</h3>
-
-                    <p>
-                        Designed and developed a custom ESP32-C3-based
-                        embedded sensor platform from the ground up.
-                        The design integrates an inverted-F PCB antenna
-                        for 2.4 GHz wireless communication, environmental
-                        sensing using the SHT30 sensor and motion sensing
-                        using the LSM6DSVTR 6-axis IMU.
-                    </p>
-
-                    <p>
-                        Developed low-level embedded firmware to interface
-                        with peripherals, process sensor data and manage
-                        microcontroller operation.
-                    </p>
-
-                    <p class="tags">
-                        ESP32-C3 · Altium · C++ · RF · Embedded Systems
-                    </p>
-
-                    <ul>
-                        <li>Custom ESP32-C3 PCB design</li>
-                        <li>Integrated 2.4 GHz inverted-F antenna</li>
-                        <li>SHT30 temperature and humidity sensing</li>
-                        <li>LSM6DSVTR accelerometer and gyroscope</li>
-                        <li>I²C peripheral communication</li>
-                        <li>Custom power regulation and decoupling</li>
-                        <li>USB/UART programming interface</li>
-                        <li>Low-level embedded firmware</li>
-                        <li>Wi-Fi and Bluetooth LE capability</li>
-                    </ul>
-
-                    <details class="viewer">
-                        <summary>View Interactive PCB Design</summary>
-                        <iframe
-                            src="https://365.altium.com/files/C55948D6-E9F8-41FB-A52D-C5E862095871"
-                            title="ESP32-C3 IoT Sensor Platform PCB"
-                            loading="lazy"
-                            allowfullscreen>
-                        </iframe>
-                    </details>
-                </div>
-            </article>
+            <div class="project-grid">
 
 
-            <!-- USB-C PD MOTOR DRIVER -->
-            <article class="project">
-                <div class="project-image">POWER ELECTRONICS</div>
+                <!-- PROJECT 1: ZYNQ DEVELOPMENT BOARD -->
 
-                <div class="project-info">
-                    <h3>Compact 9V USB-C PD Dual DC Motor Driver</h3>
+                <article class="project-card">
 
-                    <p>
-                        Designed and developed a compact, custom
-                        dual-channel DC motor driver PCB powered
-                        via USB-C Power Delivery. Integrates a
-                        CH224D PD sink controller to negotiate
-                        a 9V motor supply rail and a TB6612FNG
-                        dual H-bridge for independent bidirectional
-                        control of two DC motors.
-                    </p>
+                    <div class="project-image">
+                        <span>01 / HARDWARE DESIGN</span>
+                    </div>
 
-                    <p class="tags">
-                        Altium · USB-C PD · Power Electronics · PCB Design
-                    </p>
+                    <div class="project-info">
 
-                    <ul>
-                        <li>Compact PCB with four corner mounting holes</li>
-                        <li>USB-C PD 9V negotiation using CH224D</li>
-                        <li>TB6612FNG dual H-bridge motor driver</li>
-                        <li>Independent PWM speed and direction control</li>
-                        <li>3.3V logic interface for MCUs and FPGAs</li>
-                        <li>SS34 Schottky diode isolation</li>
-                        <li>Bulk capacitance and multi-stage decoupling</li>
-                        <li>Motor-terminal EMI suppression</li>
-                    </ul>
+                        <h3>Custom Zynq-7020 Development Board</h3>
 
-                    <details class="viewer">
-                        <summary>View Interactive PCB Design</summary>
-                        <iframe
-                            src="https://365.altium.com/files/FDD24D70-B898-4FAF-A4C0-FDA66AACF6A4"
-                            title="USB-C PD Dual Motor Driver PCB"
-                            loading="lazy"
-                            allowfullscreen>
-                        </iframe>
-                    </details>
-                </div>
-            </article>
+                        <p>
+                            Designed and developed a custom development
+                            board based on the Xilinx Zynq-7020 SoC.
+                            The project involved high-density PCB design,
+                            component selection, power distribution and
+                            hardware bring-up.
+                        </p>
 
+                        <ul>
+                            <li>Xilinx Zynq-7020 XC7Z020</li>
+                            <li>DDR3L memory</li>
+                            <li>USB-C JTAG / UART interface</li>
+                            <li>Ethernet and HDMI interfaces</li>
+                            <li>Multilayer PCB design</li>
+                        </ul>
 
-            <!-- CAN PIC MOTOR CONTROLLER -->
-            <article class="project">
-                <div class="project-image">EMBEDDED HARDWARE</div>
+                        <div class="project-tags">
+                            <span>Altium Designer</span>
+                            <span>PCB Design</span>
+                            <span>Zynq-7000</span>
+                            <span>Hardware Bring-up</span>
+                        </div>
 
-                <div class="project-info">
-                    <h3>Motor Controller with CAN & PIC MCU</h3>
+                        <div class="viewer-buttons">
+                            <button class="viewer-button"
+                                data-title="Zynq-7020 Development Board — Latest Revision"
+                                data-viewer-src="https://personal-viewer.365.altium.com/client/index.html?feature=embed&amp;source=CE974B1C-68FD-4351-A6DA-266195524C46&amp;activeView=PCB">
+                                View Latest Revision ↗
+                            </button>
 
-                    <p>
-                        Adelaide Rover Team project involving the design
-                        and programming of a PIC microcontroller-based
-                        motor controller with CAN bus communication
-                        for reliable real-time control.
-                    </p>
+                            <button class="viewer-button"
+                                data-title="Zynq-7020 Development Board — REV_01"
+                                data-viewer-src="https://personal-viewer.365.altium.com/client/index.html?feature=embed&amp;source=0398A1E6-F068-4514-92C1-5E0CF01EEDCC&amp;activeView=PCB">
+                                View REV_01
+                            </button>
 
-                    <p class="tags">
-                        PIC MCU · CAN Bus · Embedded C · Altium · PCB Design
-                    </p>
+                            <button class="viewer-button"
+                                data-title="Zynq-7020 Development Board — REV_00"
+                                data-viewer-src="https://personal-viewer.365.altium.com/client/index.html?feature=embed&amp;source=D8424FFB-76A7-47FD-BA55-A239B88AA4D8&amp;activeView=PCB">
+                                View REV_00
+                            </button>
+                        </div>
 
-                    <ul>
-                        <li>Motor control firmware development</li>
-                        <li>CAN message transmission and reception</li>
-                        <li>Motor driver and power regulation integration</li>
-                        <li>Protection and communication circuitry</li>
-                        <li>Motor and communication testing</li>
-                    </ul>
-
-                    <details class="viewer">
-                        <summary>View Interactive PCB Design</summary>
-                        <iframe
-                            src="https://365.altium.com/files/C1EA3CA8-1A70-4518-A1E1-0E65F5B69F71"
-                            title="PIC CAN Motor Controller PCB"
-                            loading="lazy"
-                            allowfullscreen>
-                        </iframe>
-                    </details>
-                </div>
-            </article>
+                    </div>
+                </article>
 
 
-            <!-- 12V BUCK CONVERTER -->
-            <article class="project">
-                <div class="project-image">POWER ELECTRONICS</div>
+                <!-- PROJECT 2: ZYNQ FPGA / SYSTEMVERILOG -->
 
-                <div class="project-info">
-                    <h3>12V High-Current DC-DC Buck Converter</h3>
+                <article class="project-card">
 
-                    <p>
-                        Designed an efficient high-current synchronous
-                        buck converter using the TPS56A37RPAR.
-                        The regulator converts a higher DC input voltage
-                        into a regulated 12V rail capable of supplying
-                        up to 10A.
-                    </p>
+                    <div class="project-image">
+                        <span>02 / FPGA DEVELOPMENT</span>
+                    </div>
 
-                    <p class="tags">
-                        Altium · TPS56A37 · Power Electronics · PCB Design
-                    </p>
+                    <div class="project-info">
 
-                    <ul>
-                        <li>12V regulated output up to 10A</li>
-                        <li>Synchronous buck converter topology</li>
-                        <li>Feedback voltage regulation</li>
-                        <li>Power filtering and decoupling</li>
-                        <li>Thermal considerations</li>
-                        <li>High-current PCB layout optimisation</li>
-                    </ul>
+                        <h3>Zynq-7020 FPGA Development</h3>
 
-                    <!-- Replace this URL if the buck converter has its own viewer link -->
-                    <details class="viewer">
-                        <summary>View Interactive PCB Design</summary>
-                        <iframe
-                            src="https://365.altium.com/files/0F67EB37-7B50-4DA1-86D2-B9500F59B411"
-                            title="12V Buck Converter PCB"
-                            loading="lazy"
-                            allowfullscreen>
-                        </iframe>
-                    </details>
-                </div>
-            </article>
+                        <p>
+                            FPGA development using the programmable logic
+                            available on the Zynq-7020 platform. Exploring
+                            digital logic design, RTL implementation and
+                            hardware verification using SystemVerilog
+                            and Vivado.
+                        </p>
+
+                        <ul>
+                            <li>RTL design using SystemVerilog</li>
+                            <li>Digital logic implementation</li>
+                            <li>Simulation and testbench development</li>
+                            <li>FPGA synthesis and implementation</li>
+                        </ul>
+
+                        <div class="project-tags">
+                            <span>SystemVerilog</span>
+                            <span>Vivado</span>
+                            <span>FPGA</span>
+                            <span>Digital Design</span>
+                        </div>
+
+                        <a href="https://github.com/SohamA12345"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+                            View GitHub Projects ↗
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- PROJECT 3: BASYS 3 -->
+
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <span>03 / DIGITAL DESIGN</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <h3>Basys 3 FPGA Projects</h3>
+
+                        <p>
+                            A collection of FPGA and digital logic projects
+                            developed using the Digilent Basys 3 board.
+                            These projects explore combinational and
+                            sequential logic, along with simulation-based
+                            verification.
+                        </p>
+
+                        <ul>
+                            <li>Half adders and full adders</li>
+                            <li>8-bit arithmetic circuits</li>
+                            <li>Flip-flops and sequential logic</li>
+                            <li>Counters and control circuits</li>
+                            <li>SystemVerilog testbenches</li>
+                        </ul>
+
+                        <div class="project-tags">
+                            <span>Verilog</span>
+                            <span>SystemVerilog</span>
+                            <span>Basys 3</span>
+                            <span>Testbenches</span>
+                        </div>
+
+                        <a href="https://github.com/SohamA12345"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+                            View GitHub Projects ↗
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- PROJECT 4: ESP32-C3 -->
+
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <span>04 / EMBEDDED SYSTEMS</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <h3>Custom ESP32-C3 IoT Sensor Platform</h3>
+
+                        <p>
+                            Designed a custom ESP32-C3 development board
+                            integrating environmental and motion sensors.
+                            The project includes a custom 2.4 GHz inverted-F
+                            PCB antenna, sensor interfaces and embedded
+                            firmware.
+                        </p>
+
+                        <ul>
+                            <li>ESP32-C3 microcontroller</li>
+                            <li>Custom inverted-F PCB antenna</li>
+                            <li>SHT30 temperature and humidity sensor</li>
+                            <li>LSM6DSVTR 6-axis IMU</li>
+                            <li>I²C sensor communication</li>
+                            <li>Wi-Fi and Bluetooth Low Energy</li>
+                        </ul>
+
+                        <div class="project-tags">
+                            <span>ESP32-C3</span>
+                            <span>Altium Designer</span>
+                            <span>Embedded C</span>
+                            <span>IoT</span>
+                            <span>RF Design</span>
+                        </div>
+
+                        <div class="viewer-buttons">
+                            <button class="viewer-button"
+                                data-title="ESP32-C3 IoT Sensor Platform"
+                                data-viewer-src="https://personal-viewer.365.altium.com/client/index.html?feature=embed&amp;source=C55948D6-E9F8-41FB-A52D-C5E862095871&amp;activeView=PCB">
+                                View PCB Design ↗
+                            </button>
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <!-- PROJECT 5: USB-C MOTOR DRIVER -->
+
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <span>05 / POWER ELECTRONICS</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <h3>USB-C PD Dual DC Motor Driver</h3>
+
+                        <p>
+                            Designed a compact dual DC motor driver powered
+                            through USB-C Power Delivery. The board uses
+                            a USB-C PD sink controller to negotiate a 9 V
+                            supply and a dual H-bridge motor driver for
+                            independent motor control.
+                        </p>
+
+                        <ul>
+                            <li>CH224D USB-C PD sink controller</li>
+                            <li>9 V USB-C PD power negotiation</li>
+                            <li>TB6612FNG dual H-bridge</li>
+                            <li>Independent PWM and direction control</li>
+                            <li>Power filtering and EMI suppression</li>
+                        </ul>
+
+                        <div class="project-tags">
+                            <span>Altium Designer</span>
+                            <span>Power Electronics</span>
+                            <span>USB-C PD</span>
+                            <span>Motor Control</span>
+                        </div>
+
+                        <div class="viewer-buttons">
+                            <button class="viewer-button"
+                                data-title="USB-C PD Dual DC Motor Driver"
+                                data-viewer-src="https://personal-viewer.365.altium.com/client/index.html?feature=embed&amp;source=FDD24D70-B898-4FAF-A4C0-FDA66AACF6A4&amp;activeView=PCB">
+                                View PCB Design ↗
+                            </button>
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <!-- PROJECT 6: CAN MOTOR CONTROLLER -->
+
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <span>06 / MOTOR CONTROL</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <h3>CAN Motor Controller with PIC MCU</h3>
+
+                        <p>
+                            Developed a motor controller based on a PIC
+                            microcontroller, incorporating CAN bus
+                            communication and motor-driving circuitry.
+                            The design focuses on reliable control,
+                            communication and power management.
+                        </p>
+
+                        <ul>
+                            <li>PIC microcontroller</li>
+                            <li>CAN bus communication</li>
+                            <li>Motor control circuitry</li>
+                            <li>Power regulation and protection</li>
+                            <li>Hardware interface design</li>
+                        </ul>
+
+                        <div class="project-tags">
+                            <span>Altium Designer</span>
+                            <span>PIC MCU</span>
+                            <span>CAN Bus</span>
+                            <span>Embedded Systems</span>
+                        </div>
+
+                        <div class="viewer-buttons">
+                            <button class="viewer-button"
+                                data-title="CAN Motor Controller with PIC MCU"
+                                data-viewer-src="https://personal-viewer.365.altium.com/client/index.html?feature=embed&amp;source=C1EA3CA8-1A70-4518-A1E1-0E65F5B69F71&amp;activeView=PCB">
+                                View PCB Design ↗
+                            </button>
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <!-- PROJECT 7: 12V BUCK CONVERTER -->
+
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <span>07 / POWER CONVERSION</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <h3>12V High-Current DC-DC Buck Converter</h3>
+
+                        <p>
+                            Designed a high-current DC-DC buck converter
+                            intended to convert a 12 V input supply to
+                            a regulated lower-voltage output. The design
+                            considers switching regulation, component
+                            selection, PCB layout and thermal performance.
+                        </p>
+
+                        <ul>
+                            <li>TPS56A37RPAR synchronous buck converter</li>
+                            <li>High-current power conversion</li>
+                            <li>Feedback and output regulation</li>
+                            <li>Input and output filtering</li>
+                            <li>PCB layout and thermal considerations</li>
+                        </ul>
+
+                        <div class="project-tags">
+                            <span>Altium Designer</span>
+                            <span>DC-DC Conversion</span>
+                            <span>Power Electronics</span>
+                            <span>PCB Design</span>
+                        </div>
+
+                        <div class="viewer-buttons">
+                            <button class="viewer-button"
+                                data-title="12V High-Current DC-DC Buck Converter"
+                                data-viewer-src="https://personal-viewer.365.altium.com/client/index.html?feature=embed&amp;source=0F67EB37-7B50-4DA1-86D2-B9500F59B411&amp;activeView=PCB">
+                                View PCB Design ↗
+                            </button>
+                        </div>
+
+                    </div>
+                </article>
+
+
+            </div>
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section class="about-section" id="about">
+
+            <div class="section-heading">
+                <p class="section-label">A LITTLE ABOUT ME</p>
+                <h2>Engineering meets curiosity.</h2>
+            </div>
+
+            <div class="about-content">
+                <p>
+                    I'm studying a Bachelor of Engineering (Honours)
+                    in Electrical and Electronic Engineering alongside
+                    a Bachelor of Mathematical and Computer Sciences
+                    at Adelaide University.
+                </p>
+
+                <p>
+                    My interests include digital hardware design,
+                    FPGA development, embedded systems, PCB design
+                    and electronics. I enjoy working across both
+                    hardware and software, from designing circuits
+                    to implementing and testing the firmware that
+                    brings them to life.
+                </p>
+
+                <p>
+                    I'm always looking to learn new technologies,
+                    take on challenging projects and develop
+                    practical engineering skills.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+        <p>Designed and built by Soham Aich.</p>
+
+        <a href="https://github.com/SohamA12345"
+           target="_blank"
+           rel="noopener noreferrer">
+            GitHub ↗
+        </a>
+    </footer>
+
+
+    <!-- ================= ALTIUM VIEWER MODAL ================= -->
+
+    <dialog class="viewer-modal" id="viewer-modal">
+
+        <div class="modal-header">
+
+            <h2 id="modal-title">PCB Design Viewer</h2>
+
+            <button class="modal-close"
+                    id="modal-close"
+                    aria-label="Close viewer">
+                &times;
+            </button>
 
         </div>
-    </section>
+
+        <div class="modal-content">
+
+            <iframe
+                id="altium-iframe"
+                src="about:blank"
+                title="Altium PCB Design Viewer"
+                allowfullscreen
+                loading="lazy">
+            </iframe>
+
+        </div>
+
+        <div class="modal-footer">
+            <p>
+                Interactive PCB preview powered by Altium 365.
+            </p>
+        </div>
+
+    </dialog>
 
 
-    <!-- ABOUT -->
-    <section id="about">
-        <p class="eyebrow">ABOUT ME</p>
+    <!-- ================= JAVASCRIPT ================= -->
 
-        <h2>Building at the intersection of hardware and software.</h2>
+    <script>
 
-        <p>
-            I'm studying Electrical & Electronic Engineering and
-            Mathematical & Computer Sciences at Adelaide University.
-            My interests include digital design, FPGA development,
-            embedded systems, electronics engineering and hardware
-            development.
-        </p>
+        const modal = document.getElementById("viewer-modal");
 
-        <p class="skills">
-            SystemVerilog · Verilog · C++ · Python · Altium Designer
-            · AMD Vivado · Embedded Systems · PCB Design · Digital Logic
-        </p>
-    </section>
+        const modalTitle = document.getElementById("modal-title");
 
-</main>
+        const modalClose = document.getElementById("modal-close");
+
+        const altiumIframe = document.getElementById("altium-iframe");
 
 
-<!-- FOOTER -->
-<footer>
-    <p>© 2026 Soham Aich</p>
-    <a href="https://github.com/SohamA12345">GitHub ↗</a>
-</footer>
+        // Open the viewer when a project button is clicked.
+
+        document.querySelectorAll(".viewer-button").forEach(button => {
+
+            button.addEventListener("click", () => {
+
+                const viewerURL = button.dataset.viewerSrc;
+
+                const title = button.dataset.title;
+
+                modalTitle.textContent = title;
+
+                // Load the selected Altium design.
+
+                altiumIframe.src = viewerURL;
+
+                // Display the modal.
+
+                modal.showModal();
+
+            });
+
+        });
+
+
+        // Close the viewer using the X button.
+
+        modalClose.addEventListener("click", () => {
+
+            modal.close();
+
+        });
+
+
+        // Close the viewer when the user clicks outside the window.
+
+        modal.addEventListener("click", event => {
+
+            if (event.target === modal) {
+
+                modal.close();
+
+            }
+
+        });
+
+
+        // Stop the Altium viewer when the modal closes.
+
+        modal.addEventListener("close", () => {
+
+            altiumIframe.src = "about:blank";
+
+        });
+
+    </script>
 
 </body>
 </html>
