@@ -393,6 +393,29 @@
 
         // Keep the footer year current automatically.
         document.getElementById("current-year").textContent = new Date().getFullYear();
+
+        
+        // Copy email address to clipboard
+        const copyEmailButton = document.getElementById("copy-email");
+        const copyFeedback = document.getElementById("copy-feedback");
+        
+        copyEmailButton.addEventListener("click", async () => {
+            try {
+                await navigator.clipboard.writeText("sohamaich12345@gmail.com");
+        
+                copyFeedback.textContent = "Email copied!";
+                copyEmailButton.textContent = "Copied ✓";
+        
+                setTimeout(() => {
+                    copyFeedback.textContent = "";
+                    copyEmailButton.textContent = "Copy Email";
+                }, 2500);
+        
+            } catch (error) {
+                copyFeedback.textContent = "Copy unavailable — use Email me directly.";
+            }
+        });
+        
     </script>
 </body>
 </html>
