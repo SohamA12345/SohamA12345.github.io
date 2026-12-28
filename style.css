@@ -1091,3 +1091,47 @@ section {
     object-fit: cover;
     display: block;
 }
+/* HERO TWO-COLUMN LAYOUT */
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) minmax(220px, 0.8fr);
+    align-items: center;
+    gap: 55px;
+    padding: 50px 0 80px;
+}
+
+.hero-content {
+    min-width: 0;
+}
+
+/* PORTRAIT VIDEO */
+.hero-video {
+    width: 100%;
+    max-width: 300px;
+    aspect-ratio: 9 / 16;
+    justify-self: center;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 0 0 30px rgba(54, 168, 120, 0.15);
+}
+
+.hero-video video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* MOBILE LAYOUT */
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-video {
+        max-width: 260px;
+        justify-self: start;
+    }
+}
