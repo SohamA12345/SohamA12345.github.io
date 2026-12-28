@@ -1050,3 +1050,27 @@ section {
         grid-template-columns: 1fr;
     }
 }
+/* Highlight primary technical skills */
+
+.skill-tags .primary-skill {
+    color: var(--gold);
+    border-color: var(--gold);
+    background: rgba(212, 175, 55, 0.10);
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.08);
+
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+}
+
+.skill-tags .primary-skill::before {
+    content: "★";
+    color: var(--gold);
+    font-size: 11px;
+}
+
+.skill-tags .primary-skill:hover {
+    background: rgba(212, 175, 55, 0.17);
+    box-shadow: 0 0 14px rgba(212, 175, 55, 0.2);
+}
