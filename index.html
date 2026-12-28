@@ -479,110 +479,181 @@
     </footer>
 
 
-    <!-- ================= ALTIUM VIEWER MODAL ================= -->
 
-    <dialog class="viewer-modal" id="viewer-modal">
+<!-- ================= ALTIUM VIEWER MODAL ================= -->
 
-        <div class="modal-header">
+<dialog class="viewer-modal" id="viewer-modal">
 
-            <h2 id="modal-title">PCB Design Viewer</h2>
+    <div class="modal-header">
 
-            <button class="modal-close"
-                    id="modal-close"
-                    aria-label="Close viewer">
-                &times;
-            </button>
+        <h2 id="modal-title">PCB Design Viewer</h2>
+
+        <button class="modal-close"
+                id="modal-close"
+                aria-label="Close viewer">
+            &times;
+        </button>
+
+    </div>
+
+    <div class="modal-content">
+
+        <!-- Binary loading animation -->
+
+        <div class="binary-loader" id="binary-loader">
+
+            <div class="binary-rain" aria-hidden="true">
+                <span>010101<br>101010<br>010110<br>101001</span>
+                <span>101010<br>010101<br>110010<br>001101</span>
+                <span>010011<br>101100<br>011010<br>100101</span>
+                <span>110101<br>001010<br>101101<br>010010</span>
+                <span>101001<br>010110<br>110010<br>001101</span>
+                <span>011010<br>100101<br>010101<br>101010</span>
+                <span>100110<br>011001<br>101010<br>010101</span>
+                <span>010101<br>110010<br>001101<br>101010</span>
+            </div>
+
+            <div class="loader-content">
+
+                <div class="loader-icon">0101</div>
+
+                <h3>Initialising PCB Viewer</h3>
+
+                <p>Loading Altium 365 design...</p>
+
+                <div class="loader-progress">
+                    <span></span>
+                </div>
+
+            </div>
 
         </div>
 
-        <div class="modal-content">
+        <!-- Altium embedded viewer -->
 
-            <iframe
-                id="altium-iframe"
-                src="about:blank"
-                title="Altium PCB Design Viewer"
-                allowfullscreen
-                loading="lazy">
-            </iframe>
+        <iframe
+            id="altium-iframe"
+            src="about:blank"
+            title="Altium PCB Design Viewer"
+            allowfullscreen
+            loading="eager">
+        </iframe>
 
-        </div>
+    </div>
 
-        <div class="modal-footer">
-            <p>
-                Interactive PCB preview powered by Altium 365.
-            </p>
-        </div>
+    <div class="modal-footer">
+        <p>Interactive PCB preview powered by Altium 365.</p>
+    </div>
 
-    </dialog>
+</dialog>
 
 
     <!-- ================= JAVASCRIPT ================= -->
 
     <script>
 
+
         const modal = document.getElementById("viewer-modal");
-
         const modalTitle = document.getElementById("modal-title");
-
         const modalClose = document.getElementById("modal-close");
-
         const altiumIframe = document.getElementById("altium-iframe");
-
-
+        const binaryLoader = document.getElementById("binary-loader");
+        
+        let loadingTimer;
+        let loadingStartedAt = 0;
+        
+        const minimumLoadingTime = 1200;
+        
+        
         // Open the viewer when a project button is clicked.
-
+        
         document.querySelectorAll(".viewer-button").forEach(button => {
-
+        
             button.addEventListener("click", () => {
-
+        
                 const viewerURL = button.dataset.viewerSrc;
-
                 const title = button.dataset.title;
-
+        
+                // Cancel any previous loading timer.
+                clearTimeout(loadingTimer);
+        
+                // Update the modal title.
                 modalTitle.textContent = title;
-
+        
+                // Show the binary loading animation.
+                binaryLoader.classList.remove("is-hidden");
+        
+                // Record when loading started.
+                loadingStartedAt = Date.now();
+        
+                // Open the modal if it is not already open.
+                if (!modal.open) {
+                    modal.showModal();
+                }
+        
                 // Load the selected Altium design.
-
                 altiumIframe.src = viewerURL;
-
-                // Display the modal.
-
-                modal.showModal();
-
+        
             });
-
+        
         });
-
-
-        // Close the viewer using the X button.
-
+        
+        
+        // Hide the loading animation once the iframe loads.
+        // Keep it visible for at least 1.2 seconds.
+        
+        altiumIframe.addEventListener("load", () => {
+        
+            const elapsed = Date.now() - loadingStartedAt;
+        
+            const remainingTime = Math.max(
+                0,
+                minimumLoadingTime - elapsed
+            );
+        
+            clearTimeout(loadingTimer);
+        
+            loadingTimer = setTimeout(() => {
+        
+                binaryLoader.classList.add("is-hidden");
+        
+            }, remainingTime);
+        
+        });
+        
+        
+        // Close using the X button.
+        
         modalClose.addEventListener("click", () => {
-
+        
             modal.close();
-
+        
         });
-
-
-        // Close the viewer when the user clicks outside the window.
-
+        
+        
+        // Close when clicking outside the modal.
+        
         modal.addEventListener("click", event => {
-
+        
             if (event.target === modal) {
-
                 modal.close();
-
             }
-
+        
         });
-
-
-        // Stop the Altium viewer when the modal closes.
-
+        
+        
+        // Stop the iframe and reset the loader when closing.
+        
         modal.addEventListener("close", () => {
-
+        
+            clearTimeout(loadingTimer);
+        
             altiumIframe.src = "about:blank";
-
+        
+            binaryLoader.classList.remove("is-hidden");
+        
         });
+
 
     </script>
 
