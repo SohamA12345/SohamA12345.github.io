@@ -160,11 +160,20 @@ section {
     margin-bottom: 100px;
 }
 
+
 /* 6. HERO SECTION */
 
 .hero {
-    max-width: 780px;
-    padding: 110px 0 120px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+    align-items: center;
+    gap: 45px;
+    padding: 70px 0 90px;
+}
+
+.hero-content {
+    min-width: 0;
 }
 
 .hero-label,
@@ -178,7 +187,7 @@ section {
 
 .hero h1 {
     margin-bottom: 25px;
-    font-size: clamp(38px, 7vw, 64px);
+    font-size: clamp(38px, 5vw, 64px);
     line-height: 1.2;
     letter-spacing: -2px;
 }
@@ -200,38 +209,41 @@ section {
     gap: 12px;
 }
 
-.primary-button,
-.secondary-button {
-    display: inline-block;
-    padding: 11px 20px;
-    border: 1px solid var(--green);
-    border-radius: 6px;
-    font-weight: bold;
-    transition: all 0.25s ease;
+/* LARGE PORTRAIT VIDEO */
+
+.hero-video {
+    width: 100%;
+    max-width: 380px;
+    aspect-ratio: 9 / 16;
+    justify-self: center;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 0 0 30px rgba(54, 168, 120, 0.15);
 }
 
-.primary-button {
-    background: var(--green);
-    color: #fff;
+.hero-video video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
 }
 
-.primary-button:hover {
-    transform: translateY(-2px);
-    background: var(--green-bright);
-    color: #fff;
-    box-shadow: 0 5px 20px rgba(22, 132, 91, 0.25);
+/* MOBILE HERO */
+
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 60px 0;
+    }
+
+    .hero-video {
+        max-width: 300px;
+        justify-self: start;
+    }
 }
 
-.secondary-button {
-    background: transparent;
-    color: var(--text);
-}
-
-.secondary-button:hover {
-    transform: translateY(-2px);
-    border-color: var(--green-bright);
-    color: var(--green-bright);
-}
 
 /* 7. SECTION HEADINGS */
 
@@ -1075,94 +1087,6 @@ section {
     box-shadow: 0 0 14px rgba(212, 175, 55, 0.2);
 }
 
-.hero-video {
-    width: 100%;
-    max-width: 420px;
-    aspect-ratio: 4 / 3;
-    overflow: hidden;
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    box-shadow: 0 0 25px rgba(54, 168, 120, 0.12);
-}
-
-.hero-video video {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-}
-/* HERO TWO-COLUMN LAYOUT */
-.hero {
-    display: grid;
-    grid-template-columns: minmax(0, 1.7fr) minmax(220px, 0.8fr);
-    align-items: center;
-    gap: 55px;
-    padding: 50px 0 80px;
-}
-
-.hero-content {
-    min-width: 0;
-}
-
-/* PORTRAIT VIDEO */
-.hero-video {
-    width: 100%;
-    max-width: 300px;
-    aspect-ratio: 9 / 16;
-    justify-self: center;
-    overflow: hidden;
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    box-shadow: 0 0 30px rgba(54, 168, 120, 0.15);
-}
-
-.hero-video video {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-}
-
-/* MOBILE LAYOUT */
-@media (max-width: 768px) {
-    .hero {
-        grid-template-columns: 1fr;
-        gap: 35px;
-    }
-
-    .hero-video {
-        max-width: 260px;
-        justify-self: start;
-    }
-}
-
-/* HERO MEDIA COLUMN */
-.hero-media {
-    width: 200%;
-    max-width: 300px;
-    justify-self: center;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-}
-
-/* PORTRAIT VIDEO */
-.hero-video {
-    width: 200%;
-    aspect-ratio: 9 / 16;
-    overflow: hidden;
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    box-shadow: 0 0 30px rgba(54, 168, 120, 0.15);
-}
-
-.hero-video video {
-    width: 200%;
-    height: 200%;
-    object-fit: cover;
-    display: block;
-}
-
 /* TWO PHOTOGRAPHS */
 .hero-photos {
     display: grid;
@@ -1208,7 +1132,7 @@ section {
 
 .hero-gallery-image {
     width: 100%;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 4 / 3;
     overflow: hidden;
     border: 1px solid var(--border);
     border-radius: 14px;
@@ -1236,6 +1160,6 @@ section {
     }
 
     .hero-gallery-image {
-        aspect-ratio: 16 / 9;
+        aspect-ratio: 4 / 3;
     }
 }
