@@ -1148,7 +1148,7 @@ section {
 
 /* PORTRAIT VIDEO */
 .hero-video {
-    width: 100%;
+    width: 200%;
     aspect-ratio: 9 / 16;
     overflow: hidden;
     border: 1px solid var(--border);
