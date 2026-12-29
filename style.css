@@ -1138,7 +1138,7 @@ section {
 
 /* HERO MEDIA COLUMN */
 .hero-media {
-    width: 100%;
+    width: 200%;
     max-width: 300px;
     justify-self: center;
     display: flex;
